@@ -7,6 +7,5 @@ It includes UI components stylized with [tailwindcss](https://tailwindcss.com/) 
 
 # Docs:
 - [Quick start](https://github.com/ultrasonicdevs/simplify-dev/wiki/Quick-staet)
-- Components
-- Hooks
-- Custom tailwindcss values and utilities
+- [Components](https://github.com/ultrasonicdevs/simplify-dev/wiki/Components)
+- [Hooks](https://github.com/ultrasonicdevs/simplify-dev/wiki/Hooks)

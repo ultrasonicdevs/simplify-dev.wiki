@@ -1,4 +1,3 @@
-## UI Components:
 1. [Typography](#typography)
 2. Box
 3. Input
